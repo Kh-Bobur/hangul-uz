@@ -1,0 +1,1164 @@
+[
+ {
+  "korean": "아이",
+  "reading_uz": "ai",
+  "uzbek": "bola",
+  "topic": "Alifbo",
+  "level": "A1"
+ },
+ {
+  "korean": "오이",
+  "reading_uz": "oi",
+  "uzbek": "bodring",
+  "topic": "Alifbo",
+  "level": "A1"
+ },
+ {
+  "korean": "우유",
+  "reading_uz": "uyu",
+  "uzbek": "sut",
+  "topic": "Alifbo",
+  "level": "A1"
+ },
+ {
+  "korean": "바나나",
+  "reading_uz": "banana",
+  "uzbek": "banan",
+  "topic": "Alifbo",
+  "level": "A1"
+ },
+ {
+  "korean": "커피",
+  "reading_uz": "kopi",
+  "uzbek": "qahva",
+  "topic": "Alifbo",
+  "level": "A1"
+ },
+ {
+  "korean": "한국",
+  "reading_uz": "hanguk",
+  "uzbek": "koreya",
+  "topic": "Alifbo",
+  "level": "A1"
+ },
+ {
+  "korean": "사랑",
+  "reading_uz": "sarang",
+  "uzbek": "sevgi",
+  "topic": "Alifbo",
+  "level": "A1"
+ },
+ {
+  "korean": "안녕하세요",
+  "reading_uz": "annyonghaseyo",
+  "uzbek": "salom",
+  "topic": "Tanishuv",
+  "level": "A1"
+ },
+ {
+  "korean": "안녕하십니까",
+  "reading_uz": "annyonghasimnikka",
+  "uzbek": "salom (rasmiy)",
+  "topic": "Tanishuv",
+  "level": "A1"
+ },
+ {
+  "korean": "만나서 반갑습니다",
+  "reading_uz": "mannaso bangapsimnida",
+  "uzbek": "tanishganimdan xursandman",
+  "topic": "Tanishuv",
+  "level": "A1"
+ },
+ {
+  "korean": "우즈베키스탄",
+  "reading_uz": "ujubekisutan",
+  "uzbek": "o'zbekiston",
+  "topic": "Tanishuv",
+  "level": "A1"
+ },
+ {
+  "korean": "미국",
+  "reading_uz": "miguk",
+  "uzbek": "aqsh",
+  "topic": "Tanishuv",
+  "level": "A1"
+ },
+ {
+  "korean": "일본",
+  "reading_uz": "ilbon",
+  "uzbek": "yaponiya",
+  "topic": "Tanishuv",
+  "level": "A1"
+ },
+ {
+  "korean": "중국",
+  "reading_uz": "jungguk",
+  "uzbek": "xitoy",
+  "topic": "Tanishuv",
+  "level": "A1"
+ },
+ {
+  "korean": "학생",
+  "reading_uz": "haksen",
+  "uzbek": "o'quvchi",
+  "topic": "Tanishuv",
+  "level": "A1"
+ },
+ {
+  "korean": "대학생",
+  "reading_uz": "dehaksen",
+  "uzbek": "talaba",
+  "topic": "Tanishuv",
+  "level": "A1"
+ },
+ {
+  "korean": "회사원",
+  "reading_uz": "hvesawon",
+  "uzbek": "ofis xodimi",
+  "topic": "Tanishuv",
+  "level": "A1"
+ },
+ {
+  "korean": "선생님",
+  "reading_uz": "sonsengnim",
+  "uzbek": "o'qituvchi",
+  "topic": "Tanishuv",
+  "level": "A1"
+ },
+ {
+  "korean": "도서관",
+  "reading_uz": "tosogvan",
+  "uzbek": "kutubxona",
+  "topic": "Kundalik hayot",
+  "level": "A1"
+ },
+ {
+  "korean": "식당",
+  "reading_uz": "sikdang",
+  "uzbek": "oshxona",
+  "topic": "Kundalik hayot",
+  "level": "A1"
+ },
+ {
+  "korean": "학교",
+  "reading_uz": "hakkyo",
+  "uzbek": "maktab",
+  "topic": "Kundalik hayot",
+  "level": "A1"
+ },
+ {
+  "korean": "집",
+  "reading_uz": "jip",
+  "uzbek": "uy",
+  "topic": "Kundalik hayot",
+  "level": "A1"
+ },
+ {
+  "korean": "가게",
+  "reading_uz": "gage",
+  "uzbek": "do'kon",
+  "topic": "Kundalik hayot",
+  "level": "A1"
+ },
+ {
+  "korean": "가요",
+  "reading_uz": "gayo",
+  "uzbek": "bormoq",
+  "topic": "Kundalik hayot",
+  "level": "A1"
+ },
+ {
+  "korean": "봐요",
+  "reading_uz": "bvayo",
+  "uzbek": "ko'rmoq",
+  "topic": "Kundalik hayot",
+  "level": "A1"
+ },
+ {
+  "korean": "만나요",
+  "reading_uz": "mannayo",
+  "uzbek": "uchrashmoq",
+  "topic": "Kundalik hayot",
+  "level": "A1"
+ },
+ {
+  "korean": "먹어요",
+  "reading_uz": "mogoyo",
+  "uzbek": "yemoq",
+  "topic": "Kundalik hayot",
+  "level": "A1"
+ },
+ {
+  "korean": "마셔요",
+  "reading_uz": "masyoyo",
+  "uzbek": "ichmoq",
+  "topic": "Kundalik hayot",
+  "level": "A1"
+ },
+ {
+  "korean": "공부해요",
+  "reading_uz": "gongbuheyo",
+  "uzbek": "o'qimoq",
+  "topic": "Kundalik hayot",
+  "level": "A1"
+ },
+ {
+  "korean": "어순",
+  "reading_uz": "oson",
+  "uzbek": "koreyscha gap tartibi",
+  "topic": "Kundalik hayot",
+  "level": "A1"
+ },
+ {
+  "korean": "빵",
+  "reading_uz": "ppang",
+  "uzbek": "non",
+  "topic": "Xarid",
+  "level": "A1"
+ },
+ {
+  "korean": "콜라",
+  "reading_uz": "kolla",
+  "uzbek": "kola",
+  "topic": "Xarid",
+  "level": "A1"
+ },
+ {
+  "korean": "과자",
+  "reading_uz": "gvaja",
+  "uzbek": "pechenye",
+  "topic": "Xarid",
+  "level": "A1"
+ },
+ {
+  "korean": "주스",
+  "reading_uz": "jusu",
+  "uzbek": "sharbat",
+  "topic": "Xarid",
+  "level": "A1"
+ },
+ {
+  "korean": "휴지",
+  "reading_uz": "hyuji",
+  "uzbek": "salfetka",
+  "topic": "Xarid",
+  "level": "A1"
+ },
+ {
+  "korean": "어서 오세요",
+  "reading_uz": "oso oseyo",
+  "uzbek": "xush kelibsiz",
+  "topic": "Xarid",
+  "level": "A1"
+ },
+ {
+  "korean": "아침",
+  "reading_uz": "achim",
+  "uzbek": "ertalab",
+  "topic": "Kun tartibi",
+  "level": "A1"
+ },
+ {
+  "korean": "점심",
+  "reading_uz": "jomsim",
+  "uzbek": "tush payti",
+  "topic": "Kun tartibi",
+  "level": "A1"
+ },
+ {
+  "korean": "저녁",
+  "reading_uz": "jonyok",
+  "uzbek": "kechqurun",
+  "topic": "Kun tartibi",
+  "level": "A1"
+ },
+ {
+  "korean": "밤",
+  "reading_uz": "bam",
+  "uzbek": "tun",
+  "topic": "Kun tartibi",
+  "level": "A1"
+ },
+ {
+  "korean": "오전",
+  "reading_uz": "ojon",
+  "uzbek": "tushgacha",
+  "topic": "Kun tartibi",
+  "level": "A1"
+ },
+ {
+  "korean": "오후",
+  "reading_uz": "ohu",
+  "uzbek": "tushdan keyin",
+  "topic": "Kun tartibi",
+  "level": "A1"
+ },
+ {
+  "korean": "일어나요",
+  "reading_uz": "ironayo",
+  "uzbek": "turaman",
+  "topic": "Kun tartibi",
+  "level": "A1"
+ },
+ {
+  "korean": "씻어요",
+  "reading_uz": "ssisoyo",
+  "uzbek": "yuvinaman",
+  "topic": "Kun tartibi",
+  "level": "A1"
+ },
+ {
+  "korean": "일해요",
+  "reading_uz": "ireyo",
+  "uzbek": "ishlayman",
+  "topic": "Kun tartibi",
+  "level": "A1"
+ },
+ {
+  "korean": "운동해요",
+  "reading_uz": "undongheyo",
+  "uzbek": "sport qilaman",
+  "topic": "Kun tartibi",
+  "level": "A1"
+ },
+ {
+  "korean": "와요",
+  "reading_uz": "vayo",
+  "uzbek": "kelaman",
+  "topic": "Kun tartibi",
+  "level": "A1"
+ },
+ {
+  "korean": "자요",
+  "reading_uz": "jayo",
+  "uzbek": "uxlayman",
+  "topic": "Kun tartibi",
+  "level": "A1"
+ },
+ {
+  "korean": "여동생",
+  "reading_uz": "yodongseng",
+  "uzbek": "singil",
+  "topic": "Oila",
+  "level": "A1"
+ },
+ {
+  "korean": "동생",
+  "reading_uz": "dongseng",
+  "uzbek": "uka / singil",
+  "topic": "Oila",
+  "level": "A1"
+ },
+ {
+  "korean": "남동생",
+  "reading_uz": "namdongseng",
+  "uzbek": "uka",
+  "topic": "Oila",
+  "level": "A1"
+ },
+ {
+  "korean": "가족",
+  "reading_uz": "kajok",
+  "uzbek": "oila",
+  "topic": "Oila",
+  "level": "A1"
+ },
+ {
+  "korean": "할아버지",
+  "reading_uz": "haraboji",
+  "uzbek": "bobo",
+  "topic": "Oila",
+  "level": "A1"
+ },
+ {
+  "korean": "할머니",
+  "reading_uz": "halmoni",
+  "uzbek": "buvi",
+  "topic": "Oila",
+  "level": "A1"
+ },
+ {
+  "korean": "아버지",
+  "reading_uz": "aboji",
+  "uzbek": "ota",
+  "topic": "Oila",
+  "level": "A1"
+ },
+ {
+  "korean": "어머니",
+  "reading_uz": "omoni",
+  "uzbek": "ona",
+  "topic": "Oila",
+  "level": "A1"
+ },
+ {
+  "korean": "형",
+  "reading_uz": "hyong",
+  "uzbek": "aka",
+  "topic": "Oila",
+  "level": "A1"
+ },
+ {
+  "korean": "저",
+  "reading_uz": "jo",
+  "uzbek": "men",
+  "topic": "Oila",
+  "level": "A1"
+ },
+ {
+  "korean": "아빠",
+  "reading_uz": "appa",
+  "uzbek": "dada",
+  "topic": "Oila",
+  "level": "A1"
+ },
+ {
+  "korean": "엄마",
+  "reading_uz": "omma",
+  "uzbek": "oyi",
+  "topic": "Oila",
+  "level": "A1"
+ },
+ {
+  "korean": "날씨",
+  "reading_uz": "nalssi",
+  "uzbek": "ob-havo",
+  "topic": "Ob-havo",
+  "level": "A1"
+ },
+ {
+  "korean": "비",
+  "reading_uz": "bi",
+  "uzbek": "yomg'ir",
+  "topic": "Ob-havo",
+  "level": "A1"
+ },
+ {
+  "korean": "눈",
+  "reading_uz": "nun",
+  "uzbek": "qor",
+  "topic": "Ob-havo",
+  "level": "A1"
+ },
+ {
+  "korean": "바람",
+  "reading_uz": "baram",
+  "uzbek": "shamol",
+  "topic": "Ob-havo",
+  "level": "A1"
+ },
+ {
+  "korean": "더워요",
+  "reading_uz": "dovoyo",
+  "uzbek": "issiq",
+  "topic": "Ob-havo",
+  "level": "A1"
+ },
+ {
+  "korean": "추워요",
+  "reading_uz": "chuvoyo",
+  "uzbek": "sovuq",
+  "topic": "Ob-havo",
+  "level": "A1"
+ },
+ {
+  "korean": "봄",
+  "reading_uz": "bom",
+  "uzbek": "bahor",
+  "topic": "Ob-havo",
+  "level": "A1"
+ },
+ {
+  "korean": "여름",
+  "reading_uz": "yorum",
+  "uzbek": "yoz",
+  "topic": "Ob-havo",
+  "level": "A1"
+ },
+ {
+  "korean": "가을",
+  "reading_uz": "kaul",
+  "uzbek": "kuz",
+  "topic": "Ob-havo",
+  "level": "A1"
+ },
+ {
+  "korean": "겨울",
+  "reading_uz": "kyoul",
+  "uzbek": "qish",
+  "topic": "Ob-havo",
+  "level": "A1"
+ },
+ {
+  "korean": "운동",
+  "reading_uz": "undong",
+  "uzbek": "sport",
+  "topic": "Qiziqishlar",
+  "level": "A1"
+ },
+ {
+  "korean": "독서",
+  "reading_uz": "dokso",
+  "uzbek": "kitob o'qish",
+  "topic": "Qiziqishlar",
+  "level": "A1"
+ },
+ {
+  "korean": "요리",
+  "reading_uz": "yori",
+  "uzbek": "ovqat pishirish",
+  "topic": "Qiziqishlar",
+  "level": "A1"
+ },
+ {
+  "korean": "여행",
+  "reading_uz": "yoheng",
+  "uzbek": "sayohat",
+  "topic": "Qiziqishlar",
+  "level": "A1"
+ },
+ {
+  "korean": "음악",
+  "reading_uz": "umak",
+  "uzbek": "musiqa",
+  "topic": "Qiziqishlar",
+  "level": "A1"
+ },
+ {
+  "korean": "영화",
+  "reading_uz": "yonghva",
+  "uzbek": "kino",
+  "topic": "Qiziqishlar",
+  "level": "A1"
+ },
+ {
+  "korean": "취미",
+  "reading_uz": "chwimi",
+  "uzbek": "qiziqish, hobbi",
+  "topic": "Qiziqishlar",
+  "level": "A1"
+ },
+ {
+  "korean": "좋아해요",
+  "reading_uz": "joaheyo",
+  "uzbek": "yaxshi ko'raman",
+  "topic": "Qiziqishlar",
+  "level": "A1"
+ },
+ {
+  "korean": "싫어해요",
+  "reading_uz": "siroheyo",
+  "uzbek": "yoqtirmayman",
+  "topic": "Qiziqishlar",
+  "level": "A1"
+ },
+ {
+  "korean": "매일",
+  "reading_uz": "meil",
+  "uzbek": "har kuni",
+  "topic": "Qiziqishlar",
+  "level": "A1"
+ },
+ {
+  "korean": "자주",
+  "reading_uz": "jaju",
+  "uzbek": "tez-tez",
+  "topic": "Qiziqishlar",
+  "level": "A1"
+ },
+ {
+  "korean": "가끔",
+  "reading_uz": "kakkum",
+  "uzbek": "ba'zan",
+  "topic": "Qiziqishlar",
+  "level": "A1"
+ },
+ {
+  "korean": "비빔밥",
+  "reading_uz": "bibimbap",
+  "uzbek": "aralash guruch",
+  "topic": "Taomlar",
+  "level": "A1"
+ },
+ {
+  "korean": "불고기",
+  "reading_uz": "bulgogi",
+  "uzbek": "qovurilgan go'sht",
+  "topic": "Taomlar",
+  "level": "A1"
+ },
+ {
+  "korean": "김치찌개",
+  "reading_uz": "kimchi-jjige",
+  "uzbek": "kimchili sho'rva",
+  "topic": "Taomlar",
+  "level": "A1"
+ },
+ {
+  "korean": "된장찌개",
+  "reading_uz": "dvenjang-jjige",
+  "uzbek": "soya pastali sho'rva",
+  "topic": "Taomlar",
+  "level": "A1"
+ },
+ {
+  "korean": "냉면",
+  "reading_uz": "nengmyon",
+  "uzbek": "sovuq lag'mon",
+  "topic": "Taomlar",
+  "level": "A1"
+ },
+ {
+  "korean": "갈비",
+  "reading_uz": "kalbi",
+  "uzbek": "qovurg'a go'shti",
+  "topic": "Taomlar",
+  "level": "A1"
+ },
+ {
+  "korean": "맛있어요",
+  "reading_uz": "masissoyo",
+  "uzbek": "mazali",
+  "topic": "Taomlar",
+  "level": "A1"
+ },
+ {
+  "korean": "매워요",
+  "reading_uz": "mevoyo",
+  "uzbek": "achchiq",
+  "topic": "Taomlar",
+  "level": "A1"
+ },
+ {
+  "korean": "짜요",
+  "reading_uz": "jjayo",
+  "uzbek": "sho'r",
+  "topic": "Taomlar",
+  "level": "A1"
+ },
+ {
+  "korean": "달아요",
+  "reading_uz": "darayo",
+  "uzbek": "shirin",
+  "topic": "Taomlar",
+  "level": "A1"
+ },
+ {
+  "korean": "싱거워요",
+  "reading_uz": "singovoyo",
+  "uzbek": "tuzsiz, bemaza",
+  "topic": "Taomlar",
+  "level": "A1"
+ },
+ {
+  "korean": "음식",
+  "reading_uz": "umsik",
+  "uzbek": "taom, ovqat",
+  "topic": "Taomlar",
+  "level": "A1"
+ },
+ {
+  "korean": "은행",
+  "reading_uz": "unheng",
+  "uzbek": "bank",
+  "topic": "Joylashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "우체국",
+  "reading_uz": "ucheguk",
+  "uzbek": "pochta",
+  "topic": "Joylashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "병원",
+  "reading_uz": "byongvon",
+  "uzbek": "kasalxona",
+  "topic": "Joylashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "공원",
+  "reading_uz": "kongvon",
+  "uzbek": "bog'",
+  "topic": "Joylashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "어디",
+  "reading_uz": "odi",
+  "uzbek": "qayer?",
+  "topic": "Joylashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "위",
+  "reading_uz": "vi",
+  "uzbek": "ustida",
+  "topic": "Joylashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "아래",
+  "reading_uz": "are",
+  "uzbek": "ostida",
+  "topic": "Joylashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "앞",
+  "reading_uz": "ap",
+  "uzbek": "oldida",
+  "topic": "Joylashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "뒤",
+  "reading_uz": "dvi",
+  "uzbek": "orqasida",
+  "topic": "Joylashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "옆",
+  "reading_uz": "yop",
+  "uzbek": "yonida",
+  "topic": "Joylashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "약속",
+  "reading_uz": "yaksok",
+  "uzbek": "uchrashuv, va'da",
+  "topic": "Uchrashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "월요일",
+  "reading_uz": "voryoil",
+  "uzbek": "dushanba",
+  "topic": "Uchrashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "화요일",
+  "reading_uz": "hvayoil",
+  "uzbek": "seshanba",
+  "topic": "Uchrashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "수요일",
+  "reading_uz": "suyoil",
+  "uzbek": "chorshanba",
+  "topic": "Uchrashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "목요일",
+  "reading_uz": "mogyoil",
+  "uzbek": "payshanba",
+  "topic": "Uchrashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "금요일",
+  "reading_uz": "kumyoil",
+  "uzbek": "juma",
+  "topic": "Uchrashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "토요일",
+  "reading_uz": "toyoil",
+  "uzbek": "shanba",
+  "topic": "Uchrashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "일요일",
+  "reading_uz": "iryoil",
+  "uzbek": "yakshanba",
+  "topic": "Uchrashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "오늘",
+  "reading_uz": "onul",
+  "uzbek": "bugun",
+  "topic": "Uchrashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "내일",
+  "reading_uz": "neil",
+  "uzbek": "ertaga",
+  "topic": "Uchrashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "주말",
+  "reading_uz": "jumal",
+  "uzbek": "hafta oxiri",
+  "topic": "Uchrashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "먹을까요",
+  "reading_uz": "mogulkkayo",
+  "uzbek": "birga yeylikmi",
+  "topic": "Uchrashuv",
+  "level": "A1"
+ },
+ {
+  "korean": "청소하다",
+  "reading_uz": "chongsohada",
+  "uzbek": "uy tozalash",
+  "topic": "Dam olish kunlari",
+  "level": "A1"
+ },
+ {
+  "korean": "빨래하다",
+  "reading_uz": "ppallehada",
+  "uzbek": "kir yuvish",
+  "topic": "Dam olish kunlari",
+  "level": "A1"
+ },
+ {
+  "korean": "쉬다",
+  "reading_uz": "svida",
+  "uzbek": "dam olish",
+  "topic": "Dam olish kunlari",
+  "level": "A1"
+ },
+ {
+  "korean": "구경하다",
+  "reading_uz": "kugyonghada",
+  "uzbek": "sayr, tomosha",
+  "topic": "Dam olish kunlari",
+  "level": "A1"
+ },
+ {
+  "korean": "등산하다",
+  "reading_uz": "dungsanhada",
+  "uzbek": "tog'ga chiqish",
+  "topic": "Dam olish kunlari",
+  "level": "A1"
+ },
+ {
+  "korean": "쇼핑하다",
+  "reading_uz": "syopinghada",
+  "uzbek": "xarid qilish",
+  "topic": "Dam olish kunlari",
+  "level": "A1"
+ },
+ {
+  "korean": "어제",
+  "reading_uz": "oje",
+  "uzbek": "kecha",
+  "topic": "Dam olish kunlari",
+  "level": "A1"
+ },
+ {
+  "korean": "재미있었어요",
+  "reading_uz": "jemiissossoyo",
+  "uzbek": "qiziq bo'ldi",
+  "topic": "Dam olish kunlari",
+  "level": "A1"
+ },
+ {
+  "korean": "아주",
+  "reading_uz": "aju",
+  "uzbek": "juda",
+  "topic": "Dam olish kunlari",
+  "level": "A1"
+ },
+ {
+  "korean": "버스",
+  "reading_uz": "bosu",
+  "uzbek": "avtobus",
+  "topic": "Transport",
+  "level": "A1"
+ },
+ {
+  "korean": "지하철",
+  "reading_uz": "jihachol",
+  "uzbek": "metro",
+  "topic": "Transport",
+  "level": "A1"
+ },
+ {
+  "korean": "택시",
+  "reading_uz": "teksi",
+  "uzbek": "taksi",
+  "topic": "Transport",
+  "level": "A1"
+ },
+ {
+  "korean": "기차",
+  "reading_uz": "kicha",
+  "uzbek": "poyezd",
+  "topic": "Transport",
+  "level": "A1"
+ },
+ {
+  "korean": "비행기",
+  "reading_uz": "bihenggi",
+  "uzbek": "samolyot",
+  "topic": "Transport",
+  "level": "A1"
+ },
+ {
+  "korean": "자전거",
+  "reading_uz": "jajongo",
+  "uzbek": "velosiped",
+  "topic": "Transport",
+  "level": "A1"
+ },
+ {
+  "korean": "교통",
+  "reading_uz": "kyotong",
+  "uzbek": "transport, qatnov",
+  "topic": "Transport",
+  "level": "A1"
+ },
+ {
+  "korean": "타다",
+  "reading_uz": "tada",
+  "uzbek": "minmoq (transportga)",
+  "topic": "Transport",
+  "level": "A1"
+ },
+ {
+  "korean": "집에서",
+  "reading_uz": "jibeso",
+  "uzbek": "uydan",
+  "topic": "Transport",
+  "level": "A1"
+ },
+ {
+  "korean": "학교까지",
+  "reading_uz": "hakkyokkaji",
+  "uzbek": "maktabgacha",
+  "topic": "Transport",
+  "level": "A1"
+ },
+ {
+  "korean": "시청",
+  "reading_uz": "sichong",
+  "uzbek": "shahar hokimiyati",
+  "topic": "Transport",
+  "level": "A1"
+ },
+ {
+  "korean": "더",
+  "reading_uz": "to",
+  "uzbek": "ko'proq, -roq",
+  "topic": "Transport",
+  "level": "A1"
+ },
+ {
+  "korean": "전화",
+  "reading_uz": "jonhva",
+  "uzbek": "telefon",
+  "topic": "Telefon",
+  "level": "A1"
+ },
+ {
+  "korean": "여보세요",
+  "reading_uz": "yoboseyo",
+  "uzbek": "alo",
+  "topic": "Telefon",
+  "level": "A1"
+ },
+ {
+  "korean": "전화번호",
+  "reading_uz": "jonhvabonho",
+  "uzbek": "telefon raqami",
+  "topic": "Telefon",
+  "level": "A1"
+ },
+ {
+  "korean": "잠깐만",
+  "reading_uz": "jamkkanman",
+  "uzbek": "bir daqiqa",
+  "topic": "Telefon",
+  "level": "A1"
+ },
+ {
+  "korean": "다시",
+  "reading_uz": "tasi",
+  "uzbek": "yana, qayta",
+  "topic": "Telefon",
+  "level": "A1"
+ },
+ {
+  "korean": "문자",
+  "reading_uz": "munja",
+  "uzbek": "sms xabar",
+  "topic": "Telefon",
+  "level": "A1"
+ },
+ {
+  "korean": "아마",
+  "reading_uz": "ama",
+  "uzbek": "ehtimol",
+  "topic": "Telefon",
+  "level": "A1"
+ },
+ {
+  "korean": "그런데요",
+  "reading_uz": "kurondeyo",
+  "uzbek": "ha, shunday (telefonda)",
+  "topic": "Telefon",
+  "level": "A1"
+ },
+ {
+  "korean": "들어와요",
+  "reading_uz": "durovayo",
+  "uzbek": "(uyga) qaytadi",
+  "topic": "Telefon",
+  "level": "A1"
+ },
+ {
+  "korean": "안녕히 계세요",
+  "reading_uz": "annyonghi keseyo",
+  "uzbek": "xayr",
+  "topic": "Telefon",
+  "level": "A1"
+ },
+ {
+  "korean": "편지",
+  "reading_uz": "pyonji",
+  "uzbek": "xat",
+  "topic": "Pochta va bank",
+  "level": "A1"
+ },
+ {
+  "korean": "소포",
+  "reading_uz": "sopo",
+  "uzbek": "posilka",
+  "topic": "Pochta va bank",
+  "level": "A1"
+ },
+ {
+  "korean": "보내다",
+  "reading_uz": "boneda",
+  "uzbek": "yubormoq",
+  "topic": "Pochta va bank",
+  "level": "A1"
+ },
+ {
+  "korean": "통장",
+  "reading_uz": "tongjang",
+  "uzbek": "bank daftarchasi",
+  "topic": "Pochta va bank",
+  "level": "A1"
+ },
+ {
+  "korean": "환전",
+  "reading_uz": "hvanjon",
+  "uzbek": "pul almashtirish",
+  "topic": "Pochta va bank",
+  "level": "A1"
+ },
+ {
+  "korean": "여권",
+  "reading_uz": "yokkvon",
+  "uzbek": "pasport",
+  "topic": "Pochta va bank",
+  "level": "A1"
+ },
+ {
+  "korean": "어떻게 오셨습니까",
+  "reading_uz": "ottoke osyossumnikka",
+  "uzbek": "nima ish bilan keldingiz",
+  "topic": "Pochta va bank",
+  "level": "A1"
+ },
+ {
+  "korean": "일주일",
+  "reading_uz": "iljuil",
+  "uzbek": "bir hafta",
+  "topic": "Pochta va bank",
+  "level": "A1"
+ },
+ {
+  "korean": "감사합니다",
+  "reading_uz": "kamsahamnida",
+  "uzbek": "rahmat (rasmiy)",
+  "topic": "Pochta va bank",
+  "level": "A1"
+ },
+ {
+  "korean": "머리",
+  "reading_uz": "mori",
+  "uzbek": "bosh",
+  "topic": "Dorixona",
+  "level": "A1"
+ },
+ {
+  "korean": "귀",
+  "reading_uz": "kvi",
+  "uzbek": "quloq",
+  "topic": "Dorixona",
+  "level": "A1"
+ },
+ {
+  "korean": "목",
+  "reading_uz": "mok",
+  "uzbek": "tomoq, bo'yin",
+  "topic": "Dorixona",
+  "level": "A1"
+ },
+ {
+  "korean": "배",
+  "reading_uz": "be",
+  "uzbek": "qorin",
+  "topic": "Dorixona",
+  "level": "A1"
+ },
+ {
+  "korean": "다리",
+  "reading_uz": "tari",
+  "uzbek": "oyoq",
+  "topic": "Dorixona",
+  "level": "A1"
+ },
+ {
+  "korean": "감기에 걸렸어요",
+  "reading_uz": "kamgie kollyossoyo",
+  "uzbek": "shamolladim",
+  "topic": "Dorixona",
+  "level": "A1"
+ },
+ {
+  "korean": "열이 나요",
+  "reading_uz": "yori nayo",
+  "uzbek": "isitmam bor",
+  "topic": "Dorixona",
+  "level": "A1"
+ },
+ {
+  "korean": "기침을 해요",
+  "reading_uz": "kichimul heyo",
+  "uzbek": "yo'talyapman",
+  "topic": "Dorixona",
+  "level": "A1"
+ },
+ {
+  "korean": "감기",
+  "reading_uz": "kamgi",
+  "uzbek": "shamollash",
+  "topic": "Dorixona",
+  "level": "A1"
+ },
+ {
+  "korean": "드세요",
+  "reading_uz": "duseyo",
+  "uzbek": "iching, yeng (hurmat)",
+  "topic": "Dorixona",
+  "level": "A1"
+ }
+]
